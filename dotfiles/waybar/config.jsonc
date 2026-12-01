@@ -55,6 +55,8 @@
     },
 
     "network": {
+        // Default to a Wi-Fi icon if the connection type is unknown.
+        "format": "",
         "format-wifi": "",
         "format-ethernet": "",
         "format-disconnected": "",
