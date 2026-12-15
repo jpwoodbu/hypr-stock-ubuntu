@@ -37,7 +37,7 @@ setup is good enough for me to use for the long term.
 Install the packages:
 
 ```sh
-sudo apt update && sudo apt install hyprland hypridle hyprlock hyprpaper hyprpolkitagent hyprpicker waybar wofi swayosd foot wlsunset jq fonts-font-awesome brightnessctl playerctl wl-clipboard cliphist
+sudo apt update && sudo apt install hyprland hypridle hyprlock hyprpaper hyprpolkitagent hyprpicker waybar wofi swayosd foot wlsunset jq fonts-font-awesome brightnessctl playerctl wl-clipboard cliphist mako-notifier
 ```
 
 Disable globally enabled `systemd` services since they will be managed by the
@@ -45,7 +45,7 @@ Hyprland session service (started in `hyprland.conf`) **and** so they will not
 start in a GNOME session:
 
 ```sh
-sudo systemctl --global disable hypridle.service hyprpaper.service hyprpolkitagent.service waybar.service
+sudo systemctl --global disable hypridle.service hyprpaper.service hyprpolkitagent.service waybar.service mako.service
 ```
 
 Download and extract the latest **hypr-stock-ubuntu** dotfiles release:
@@ -113,6 +113,7 @@ in the bottom right. The first thing you should do when logging in is try the
 | `playerctl`          | Used with keybindings to control media playback.                                                                                                                                                           |
 | `wl-clipboard`       | Wayland clipboard CLI. Used with the screenshot keybinding.                                                                                                                                                |
 | `cliphist`           | Clipboard manager. Used with the clipboard history keybinding.                                                                                                                                             |
+| `mako-notifier`      | Lightweight Wayland notification daemon.                                                                                                                                                                   |
 
 ## Scripts and how each one is used
 
